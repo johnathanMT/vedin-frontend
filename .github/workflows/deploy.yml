@@ -54,7 +54,7 @@ jobs:
           VITE_LINE_URL:      ${{ vars.VITE_LINE_URL      || 'https://lin.ee/s72ayHD' }}
 
       - name: Upload build output
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist        # Vite's default output folder
 
